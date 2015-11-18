@@ -32,3 +32,11 @@ Each counter button should have:
 * *An associate with location panel option* So that each event that occurs can be recorded as happening in a location. If this option is checked, then the header used in excel will be a combination of the location button header and the counter button header.
 
 ### 3. A generic behaviour timer, which is used to recorder the duration of a behaviour, when it started, and when it stopped in the chronology of a trial.
+
+Each counter button should have: 
+
+* *An optional label* - that shows the name of the action associated with the timer button
+* *An optional colour* - to make each action button stand out if required
+* *A header* - used as a column header when the information from this counter button is saved in an excel spreadsheet. 
+* *An associate with location panel option* So that each event that occurs can be recorded as happening in a location. If this option is checked, then the header used in excel will be a combination of the location button header and the counter button header.
+* These timer buttons should also count the number of times it has toggled on (been started) - this could be optionally shown on the button (perhaps smaller, in the corner, and grey, so as not to distract from the timer)
