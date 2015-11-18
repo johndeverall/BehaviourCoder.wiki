@@ -40,3 +40,9 @@ Each counter button should have:
 * *A header* - used as a column header when the information from this counter button is saved in an excel spreadsheet. 
 * *An associate with location panel option* So that each event that occurs can be recorded as happening in a location. If this option is checked, then the header used in excel will be a combination of the location button header and the counter button header.
 * These timer buttons should also count the number of times it has toggled on (been started) - this could be optionally shown on the button (perhaps smaller, in the corner, and grey, so as not to distract from the timer)
+
+### 4. Additional desired features (not yet implemented)
+
+* tabs/sections for tracking different focal animals
+* visible video tracking slider which shows an overlay of the audio
+* parallel to the video slider - colored bars indicating the buttons you are using to track actions/location/events in real time
